@@ -1,0 +1,22 @@
+{
+	"adType":"GOOGLE_AD",
+	"adObject": {
+
+		"icon":"https://lh3.googleusercontent.com/CxvhQ7QFx61zjbjaozkL_IzyOD0wwU6A_FhOtLjituloRVZB9gubzNDPmlWOUyZA3R4=w300",
+        "cover":"https://raw.githubusercontent.com/premiumphotostudio/storage/master/cover.png",
+        "appName":"Filters 4 Musically",
+        "publisherName":"Best ever Makeup Camera",
+        "packageName":"com.filters.forMusically.filters4musically",
+        "url":"https://play.google.com/store/apps/details?id=com.filters.forMusically.filters4musically"
+	},
+	
+	"smallAd": {
+
+		"icon":"https://lh3.googleusercontent.com/CxvhQ7QFx61zjbjaozkL_IzyOD0wwU6A_FhOtLjituloRVZB9gubzNDPmlWOUyZA3R4=w300",
+        "cover":"https://raw.githubusercontent.com/premiumphotostudio/storage/master/cover.png",
+        "appName":"Filters 4 Musically",
+        "publisherName":"PREMIUM PHOTO STUDIO",
+        "packageName":"com.filters.forMusically.filters4musically",
+        "url":"https://play.google.com/store/apps/details?id=com.filters.forMusically.filters4musically"
+	}
+}
